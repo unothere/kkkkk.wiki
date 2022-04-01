@@ -1,1 +1,1 @@
-Welcome to the kkkkk wiki!
+привет!
